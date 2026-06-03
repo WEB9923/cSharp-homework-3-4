@@ -1,0 +1,14 @@
+/home/amiko/Desktop/Homework-3-4/bin/Debug/net10.0/Homework-3-4
+/home/amiko/Desktop/Homework-3-4/bin/Debug/net10.0/Homework-3-4.deps.json
+/home/amiko/Desktop/Homework-3-4/bin/Debug/net10.0/Homework-3-4.runtimeconfig.json
+/home/amiko/Desktop/Homework-3-4/bin/Debug/net10.0/Homework-3-4.dll
+/home/amiko/Desktop/Homework-3-4/bin/Debug/net10.0/Homework-3-4.pdb
+/home/amiko/Desktop/Homework-3-4/obj/Debug/net10.0/Homework-3-4.GeneratedMSBuildEditorConfig.editorconfig
+/home/amiko/Desktop/Homework-3-4/obj/Debug/net10.0/Homework-3-4.AssemblyInfoInputs.cache
+/home/amiko/Desktop/Homework-3-4/obj/Debug/net10.0/Homework-3-4.AssemblyInfo.cs
+/home/amiko/Desktop/Homework-3-4/obj/Debug/net10.0/Homework-3-4.csproj.CoreCompileInputs.cache
+/home/amiko/Desktop/Homework-3-4/obj/Debug/net10.0/Homework-3-4.dll
+/home/amiko/Desktop/Homework-3-4/obj/Debug/net10.0/refint/Homework-3-4.dll
+/home/amiko/Desktop/Homework-3-4/obj/Debug/net10.0/Homework-3-4.pdb
+/home/amiko/Desktop/Homework-3-4/obj/Debug/net10.0/Homework-3-4.genruntimeconfig.cache
+/home/amiko/Desktop/Homework-3-4/obj/Debug/net10.0/ref/Homework-3-4.dll
